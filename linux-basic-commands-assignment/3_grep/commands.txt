@@ -1,0 +1,6 @@
+1. Search for word "root" in file
+grep "root" /etc/passwd
+
+Explanation:
+- grep searches for specific patterns inside a file
+- It displays all lines containing "root"

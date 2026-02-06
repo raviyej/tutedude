@@ -1,0 +1,9 @@
+1. Set environment variable
+export MY_VAR="Hello, Linux!"
+
+2. Display environment variable
+echo "$MY_VAR"
+
+Explanation:
+- export creates environment variable
+- echo displays its value

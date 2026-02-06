@@ -1,0 +1,9 @@
+1. Create file
+touch secure.txt
+
+2. Change permission to read-only
+chmod 444 secure.txt
+
+Explanation:
+- touch creates empty file
+- chmod 444 sets read-only permission for owner, group, and others

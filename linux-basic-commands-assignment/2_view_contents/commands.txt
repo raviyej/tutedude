@@ -1,0 +1,13 @@
+1. Display full file content
+cat /etc/passwd
+
+2. Display first 5 lines
+head -n 5 /etc/passwd
+
+3. Display last 5 lines
+tail -n 5 /etc/passwd
+
+Explanation:
+- cat shows complete file content
+- head shows starting lines of file
+- tail shows ending lines of file

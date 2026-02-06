@@ -1,0 +1,5 @@
+1. Download file using wget
+wget https://repo.mongodb.org/yum/redhat/9/mongodb-org/7.0/x86_64/RPMS/mongodb-org-7.0.6-1.el9.x86_64.rpm
+
+Explanation:
+- wget downloads files from the internet using URL

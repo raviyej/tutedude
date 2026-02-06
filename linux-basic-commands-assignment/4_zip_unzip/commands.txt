@@ -1,0 +1,13 @@
+1. Compress directory
+zip -r test_dir.zip test_dir
+
+2. Create new directory for unzip
+mkdir unzipped_dir
+
+3. Unzip file into directory
+unzip test_dir.zip -d unzipped_dir
+
+Explanation:
+- zip -r compresses directory recursively
+- mkdir creates folder
+- unzip extracts zip files
